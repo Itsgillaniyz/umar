@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .navbar{
+        display: flex;
+        justify-content: space-between;
+        padding: 30px 70px;
+        align-items: center;
+        border-bottom: 1px solid;
+    }
+    .navbar .menus ul{
+        display: flex;
+        gap: 50px;
+        list-style: none;
+    }
+     .navbar .menus ul li a{
+        text-decoration: none;
+        color: black;
+     }
+     .navbar .input input{
+        padding: 5px;
+        outline: none;
+        border-radius: 5px;
+     }
+     .nav-icons .one{
+        width: 4;
+        height: 4;
+        margin-right: 20px;
+     }
+     .nav-icons .two{
+         width: 20px;
+        height: 20px;
+     }
+     .hero{
+        display: flex;
+        justify-content: space-between;
+     }
+     .hero-text,.hero-img{
+        padding: 30px 70px;
+        
+     }
+     .hero-text h3,.hero-img{
+        margin-top: 20px;
+     }
+
+     .bar{
+        width: 2px;
+        height: 410px;
+        border: 1px solid;
+     }
+     .heading h1{
+        margin-left: 70px;
+     }
+     .today{
+        height: 350px;
+        margin-top: 50px;
+     }
+     .today-text{
+        margin-left: 70px;
+        margin-top: 30px;
+     }
+     .cards{
+        height: 300px;
+        /* border: 1px solid; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 80px;
+        
+     }
+     .card{
+        height: 200px;
+        /* border: 1px solid; */
+        width: 200px;
+        background-color: #F5F5F5;
+        position: relative;
+     }
+     .card img{
+        height: 120px;
+        margin-left: 35px;
+        margin-top: 40px;
+     }
+     .card .today-icon{
+        position: absolute;
+        right: 0;
+        top: 0;
+     }
+     .today-icon .one, .two{
+        /* background-color: white;
+        border-radius: 50%; */
+        height: 25px;
+        width: 25px;
+        margin-top: 8px;
+        margin-right: 10px;
+     }
+     .card .discount{
+        position: absolute;
+        top: 0;
+        background-color: red;
+        color: white;
+        height: 25px;
+        width: 60px;
+        text-align: center;
+        line-height: 25px;
+        border-radius: 5px;
+        margin-top: 10px;
+        margin-left: 10px;
+     }
+     .today-text1{
+        margin-top: 25px;
+     }
+     .today-text2{
+        margin-top: 35px;
+     }
+     .today-text{
+        margin-top: 45px;
+        margin-left: 5px;
+     }
+     .today-text .price , .today-text1 .price ,.today-text2 .price{
+        display: flex;
+        gap: 10px;
+     }
+     .stars .star-icon {
+        color: yellow;
+     }
+     .card .img1 img{
+        width: 150px;
+        margin-left: 22px;
+
+     }
+     .card .img2 img{
+        margin-left: 20px;
+        margin-top: 60px;
+     }
+     .card .img3 img{
+        margin-left: 65px;
+        margin-top: 50px;
+     }
+     .today-btn{
+        margin-top: 40px;
+        background-color: #DB4444;
+        color: white;
+        padding: 15px 25px;
+        border-radius: 5px;
+        outline: none;
+        border: none;
+        margin-left: 46%;
+     }
+     .categories{
+        height: 350px;
+     }
+     .categories-text{
+        display: flex;
+        justify-content: space-between;
+        padding: 40px 100px;
+     }
+     .categories-icon,.product-icon{
+        margin-top: 10px;
+     }
+     .categories-cards{
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+     }
+     .categories-card{
+        height: 150px;
+        width: 150px;
+        border: 1px solid;
+        text-align: center;
+     }
+     .categories-img{
+        margin-top: 40px;
+     }
+     hr{
+        margin-top: 30px;
+     }
+     .month{
+        height: 500px;
+        padding: 30px 100px;
+
+     }
+     .month-text{
+        display: flex;
+        justify-content: space-between;
+     }
+     .month-btn button{
+        background-color: #DB4444;
+        color: white;
+        padding: 15px 25px;
+        border-radius: 5px;
+        outline: none;
+        border: none;
+     }
+     .card .month-img{
+        margin-top: 19px;
+     }
+     .card .month-img1{
+        margin-top: 10px;
+     }
+     .enhance-img{
+        text-align: center;
+     }
+      .enhance-img img{
+        width: 1050px;
+    }
+    .products{
+        height: 850px;
+        padding: 30px 100px;
+    }
+    .product-text{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 40px;
+    }
+    .arrival-text{
+        padding: 0px 100px;
+    }
+    .arrival-img{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+    .arrival-img img{
+        height: 500px;
+        width: 500px;
+        margin-top: 40px;
+    }
+    .delivery{
+        height: 250px;
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 80px;
+    }
+    .delivery-card{
+        height: 200px;
+        width: 300px;
+        /* border: 1px solid; */
+        text-align: center;
+    }
+    .delivery-card h3{
+        margin-top: 20px;
+    }
+     .delivery-card p{
+        margin-top: 10px;
+     }
+     footer{
+        height: 400px;
+        background-color: black;
+        color: white;
+     }
+     .download-icons i{
+        color: white;
+     }
+     .container{
+        display: flex;
+        justify-content: space-between;
+        padding: 30px 70px;
+     }
+     .exclusive h2, h3,p,input,.support h2,p,span,h5 ,.account h2,h5 ,.quick h2,h5{
+        margin-top: 20px;
+        color: #7D8184;
+     }
+     .exclusive input{
+        height: 30px;
+        border: 1px solid;
+        padding: 10px;
+        background-color: black;
+        color: white;
+        border-radius: 5px;
+     }
+     .download h2,p,img,.download-icons{
+        margin-top: 20px;
+     }
+     .exclusive h2,.support h2,.account h2,.quick h2{
+        color: white;
+     }
+
+     @media screen and (max-width:786px){
+        .navbar{
+            flex-direction: column;
+            padding: 15px 20px;
+            gap: 15px;
+        }
+         .navbar .menus ul{
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+         }
+     }
+     @media screen and (max-width:786px){
+        .hero{
+            flex-direction: column;
+        }
+        .bar{
+            display: none;
+        }
+        .hero-text,.hero-img{
+            padding: 20px;
+            text-align: center;
+        }
+          .hero-img img { width: 100%; } 
+     }
+     
+   
+
+
+
+
+  </style>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <h1>Exclusive</h1>
+            </div>
+            <div class="menus">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Sign Up</a></li>
+                </ul>
+            </div>
+            <div class="input">
+                
+             <i class="fa-solid fa-magnifying-glass"></i>   <input type="text" placeholder="What are you looking for?">
+            </div>
+            <div class="nav-icons">
+       <i class="one fa-regular fa-heart"></i>
+       <i class="two fa-solid fa-cart-arrow-down"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div class="hero">
+                <div class="hero-text">
+                    <h3>Woman’s Fashion</h3>
+                    <h3>Men’s Fashion</h3>
+                    <h3>Electronics</h3>
+                    <h3>Home & Lifestyle</h3>
+                    <h3>Medicine</h3>
+                    <h3>Sports & Outdoor</h3>
+                    <h3>Baby’s & Toys</h3>
+                    <h3>Groceries & Pets</h3>
+                    <h3>Health & Beauty</h3>
+                </div>
+                <div class="bar">
+
+                </div>
+                <div class="hero-img">
+                    <img src="./assets/Frame 560.png" alt="">
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="today">
+                <div class="heading">
+                    <h1>Flash Sales</h1>
+                </div>
+                <div class="cards">
+                    <div class="card">
+                        <img src="./assets/g92-2-500x500 1.png" alt="">
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                    
+                    <div class="card">
+                        <div class="img1">
+                        <img src="./assets/ak-900-01-500x500 1.png" alt="">
+                        </div>
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                    <div class="card">
+                        <div class="img2">
+                        <img src="./assets/g27cq4-500x500 1.png" alt="">
+                        </div>
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text1">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                   <div class="card">
+                    <div class="img3">
+                        <img src="./assets/sam-moghadam-khamseh-kvmdsTrGOBM-unsplash 1.png" alt="">
+                        </div>
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text2">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                </div>
+            </div>
+            <button class="today-btn">View all products</button>
+        </section>
+        <hr>
+        <section>
+            <div class="categories">
+                <div class="categories-text">
+                    <h1>Browse By Category</h1>
+                    <div class="categories-icon">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="categories-cards">
+                 <div class="categories-card">
+                    <div class="categories-img">
+                    <img src="./assets/Category-CellPhone.png" alt="">
+                    </div>
+                    <span>Phone</span>
+                 </div>
+                 <div class="categories-card">
+                    <div class="categories-img">
+                    <img src="./assets/Category-Computer.png" alt="">
+                    </div>
+                    <span>Computer</span>
+                 </div>
+                 <div class="categories-card">
+                    <div class="categories-img">
+                    <img src="./assets/Category-SmartWatch.png" alt="">
+                    </div>
+                    <span>Watch</span>
+                 </div>
+                 <div class="categories-card">
+                    <div class="categories-img">
+                    <img src="./assets/Category-Camera.png" alt="">
+                    </div>
+                    <span>Camera</span>
+                 </div>
+                 <div class="categories-card">
+                    <div class="categories-img">
+                    <img src="./assets/Category-Headphone.png" alt="">
+                    </div>
+                    <span>Headphone</span>
+                 </div>
+                 <div class="categories-card">
+                    <div class="categories-img">
+                    <img src="./assets/Category-Gamepad.png" alt="">
+                    </div>
+                    <span>Gamepad</span>
+                 </div>
+                </div>
+            </div>
+        </section>
+        <hr>
+        <section>
+            <div class="month">
+                <div class="month-text">
+                    <h1>Best Selling Products</h1>
+                    <div class="month-btn">
+                        <button>View all</button>
+                    </div>
+                </div>
+                <div class="month-card">
+                    <div class="cards">
+                    <div class="card">
+                        <img src="./assets/Frame 605.png" alt="">
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                    
+                    <div class="card">
+                        <div class="img">
+                        <img src="./assets/Frame 606.png" alt="">
+                        </div>
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                    <div class="card">
+                        <div class="month-img">
+                        <img src="./assets/Frame 610.png" alt="">
+                        </div>
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text1">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                   <div class="card">
+                    <div class="month-img1">
+                        <img src="./assets/Frame 612.png" alt="">
+                        </div>
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text2">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="enhance-img">
+                <img src="./assets/Frame 600.png" alt="">
+            </div>
+        </section>
+
+        <section>
+            <div class="products">
+                <div class="product-text">
+                    <h1>Explore Our Products</h1>
+                    <div class="product-icon">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="month-card">
+                    <div class="cards">
+                    <div class="card">
+                        <img src="./assets/Frame 605.png" alt="">
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                    
+                    <div class="card">
+                        <div class="img">
+                        <img src="./assets/Frame 606.png" alt="">
+                        </div>
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                    <div class="card">
+                        <div class="month-img">
+                        <img src="./assets/Frame 610.png" alt="">
+                        </div>
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text1">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                   <div class="card">
+                    <div class="month-img1">
+                        <img src="./assets/Frame 612.png" alt="">
+                        </div>
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text2">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                </div>
+                </div>
+
+                <div class="month-card">
+                    <div class="cards">
+                    <div class="card">
+                        <img src="./assets/Frame 605.png" alt="">
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                    
+                    <div class="card">
+                        <div class="img">
+                        <img src="./assets/Frame 606.png" alt="">
+                        </div>
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                    <div class="card">
+                        <div class="month-img">
+                        <img src="./assets/Frame 610.png" alt="">
+                        </div>
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text1">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                   <div class="card">
+                    <div class="month-img1">
+                        <img src="./assets/Frame 612.png" alt="">
+                        </div>
+                        <div class="today-icon">
+                            <div class="one">
+                        <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div class="two">
+                        <i class="fa-regular fa-eye"></i>
+                        </div>
+                        </div>
+                        <div class="discount">-40%</div>
+                        <div class="today-text2">
+                            <span>HAVIT HV-G92 Gamepad</span>
+                            <div class="price">
+                            <h4>$120</h4>
+                            <h4>$160</h4>
+                            </div>
+                            <div class="stars">
+                                <div class="star-icon">
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                       
+                    </div>
+                </div>
+                </div>
+                            <button class="today-btn">View all products</button>
+
+            </div>
+        </section>
+
+        <section>
+            <div class="arrival">
+                <div class="arrival-text">
+                    <h1>New Arrival</h1>
+                </div>
+                <div class="arrival-img">
+                    <div class="arrival-img1">
+                       <img src="./assets/Frame 684.png" alt="">
+                    </div>
+                    <div class="arrival-img2">
+                       <img src="./assets/Frame 738.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="delivery">
+                <div class="delivery-card">
+                    <img src="./assets/Services.png" alt="">
+                    <h3>FREE AND FAST DELIVERY</h3>
+                    <p>Free delivery for all orders over $140</p>
+                </div>
+                <div class="delivery-card">
+                    <img src="./assets/Services (1).png" alt="">
+                    <h3>24/7 CUSTOMER SERVICE</h3>
+                    <p>Friendly 24/7 customer support</p>
+                </div>
+                <div class="delivery-card">
+                    <img src="./assets/Services (2).png" alt="">
+                    <h3>MONEY BACK GUARANTEE</h3>
+                    <p>We return money within 30 days</p>
+                </div>
+            </div>
+        </section>
+    </main>
+   
+    <footer>
+        <div class="container">
+            <div class="exclusive">
+                <h2>Exclusive</h2>
+                <h3>Subscribe</h3>
+                <p>Get 10% off your first order</p>
+                <input type="text" placeholder="Enter your email">
+            </div>
+            <div class="support">
+                <h2>Support</h2>
+                <p>111 Bijoy sarani, Dhaka, <br/>  DH 1515, Bangladesh.</p>
+                <p>exclusive@gmail.com</p>
+                <h5>+88015-88888-9999</h5>
+            </div>
+            <div class="account">
+                <h2>Account</h2>
+                <h5>My Account</h5>
+                <h5>Login / Register</h5>
+                <h5>Cart</h5>
+                <h5>Wishlist</h5>
+                <h5>Shop</h5>
+            </div>
+            <div class="quick">
+                <h2>Quick Link</h2>
+                <h5>Privacy Policy</h5>
+                <h5>Terms Of Use</h5>
+                <h5>FAQ</h5>
+                <h5>Contact</h5>
+            </div>
+            <div class="download">
+                <h2>Download App</h2>
+                <p>Save $3 with App New User Only</p>
+                <img src="assets/Frame 719.png" alt="">
+                <div class="download-icons">
+                    <i class="fa-brands fa-facebook"></i>  
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>  
+                    <i class="fa-brands fa-linkedin"></i>            
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js" integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+</html>
